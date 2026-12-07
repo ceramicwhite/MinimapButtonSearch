@@ -412,6 +412,7 @@ test('every TOC has the same version and lists the code', function ()
     eq(v, version, 'version in the ' .. suffix .. ' TOC')
     eq(toc:find('MinimapButtonSearch.lua', 1, true) ~= nil, true, 'the ' .. suffix .. ' TOC lists the code')
     eq(toc:match('## Title: ([^\r\n]+)'), 'MinimapButtonButton Search Bar', 'the name of the project on CurseForge, in the ' .. suffix .. ' TOC')
+    eq(toc:match('## X%-Curse%-Project%-ID: ([^\r\n]+)'), '1859249', 'the CurseForge project, in the ' .. suffix .. ' TOC')
     eq(toc:match('## Dependencies: ([^\r\n]+)'), 'MinimapButtonButton', 'the game loads MinimapButtonButton first, per the ' .. suffix .. ' TOC')
   end
 end)
