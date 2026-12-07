@@ -14,6 +14,7 @@ required-dependencies:
   - minimapbuttonbutton
 
 ignore:
+  - branding
   - dist
   - docs
   - scripts

@@ -430,5 +430,15 @@ test('the CurseForge packager is told which folder to make, and the license goes
   eq(read('LICENSE'):find('MIT License', 1, true) ~= nil, true, 'MIT asks for its notice in every copy')
 end)
 
+test('the logo CurseForge asks for is a PNG, square, at least 400 by 400, and left out of the package', function ()
+  local png = read('branding/logo.png')
+  eq(png:sub(1, 8), '\137PNG\r\n\26\n', 'a PNG')
+  local function int (at) return png:byte(at) * 16777216 + png:byte(at + 1) * 65536 + png:byte(at + 2) * 256 + png:byte(at + 3) end
+  local width, height = int(17), int(21) -- the IHDR chunk
+  eq(width, height, 'square')
+  eq(width >= 400, true, 'at least 400 wide, it is ' .. width)
+  eq(read('.pkgmeta'):find('\n  - branding\n', 1, true) ~= nil, true, 'the logo is not part of the addon')
+end)
+
 say(string.format('%d passed, %d failed', passed, failed))
 os.exit(failed == 0 and 0 or 1)

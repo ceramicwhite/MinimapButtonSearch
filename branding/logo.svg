@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34240e"/><stop offset="1" stop-color="#0c0804"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0a8"/><stop offset="0.45" stop-color="#ffd100"/><stop offset="1" stop-color="#a87a0a"/>
+    </linearGradient>
+    <radialGradient id="lit" cx="0.38" cy="0.32" r="0.8">
+      <stop offset="0" stop-color="#ffe98a"/><stop offset="0.55" stop-color="#d89a10"/><stop offset="1" stop-color="#6e4806"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#000" flood-opacity="0.6"/></filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect x="14" y="14" width="484" height="484" rx="34" fill="none" stroke="url(#gold)" stroke-width="7"/>
+  <rect x="30" y="30" width="452" height="452" rx="22" fill="none" stroke="#ffd100" stroke-width="1.8" opacity="0.4"/>
+
+  <!-- the search bar: a magnifier, what has been typed, and the caret -->
+  <g filter="url(#shadow)">
+    <rect x="64" y="62" width="384" height="78" rx="24" fill="#0d0905" stroke="url(#gold)" stroke-width="6"/>
+  </g>
+  <circle cx="110" cy="97" r="16" fill="none" stroke="#fff3b0" stroke-width="7"/>
+  <path d="M122 109 L137 124" stroke="#fff3b0" stroke-width="8" stroke-linecap="round"/>
+  <rect x="164" y="95" width="46" height="11" rx="5.5" fill="#fff3b0" opacity="0.9"/>
+  <rect x="218" y="95" width="30" height="11" rx="5.5" fill="#fff3b0" opacity="0.9"/>
+  <rect x="258" y="80" width="6" height="42" rx="3" fill="#ffd100"/>
+
+  <!-- the panel's buttons: all dimmed but the one that matched -->
+  <g fill="#1b1409" stroke="#6b5420" stroke-width="5" opacity="0.6">
+    <circle cx="156" cy="222" r="40"/><circle cx="256" cy="222" r="40"/><circle cx="356" cy="222" r="40"/>
+    <circle cx="156" cy="322" r="40"/>                                  <circle cx="356" cy="322" r="40"/>
+    <circle cx="156" cy="422" r="40"/><circle cx="256" cy="422" r="40"/><circle cx="356" cy="422" r="40"/>
+  </g>
+  <g fill="#4a3a1a" opacity="0.55">
+    <circle cx="156" cy="222" r="15"/><circle cx="256" cy="222" r="15"/><circle cx="356" cy="222" r="15"/>
+    <circle cx="156" cy="322" r="15"/>                                  <circle cx="356" cy="322" r="15"/>
+    <circle cx="156" cy="422" r="15"/><circle cx="256" cy="422" r="15"/><circle cx="356" cy="422" r="15"/>
+  </g>
+
+  <circle cx="256" cy="322" r="64" fill="#ffd100" opacity="0.4" filter="url(#glow)"/>
+  <g filter="url(#shadow)">
+    <circle cx="256" cy="322" r="48" fill="url(#lit)" stroke="url(#gold)" stroke-width="10"/>
+  </g>
+  <path d="M256 296 l6 20 20 6 -20 6 -6 20 -6 -20 -20 -6 20 -6 z" fill="#fff8e0" stroke="#7a5408" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- sparkles -->
+  <g fill="#fff8d0">
+    <path d="M434 292 l5 16 16 5 -16 5 -5 16 -5 -16 -16 -5 16 -5 z"/>
+    <path d="M92 380 l3.5 11 11 3.5 -11 3.5 -3.5 11 -3.5 -11 -11 -3.5 11 -3.5 z" opacity="0.8"/>
+  </g>
+</svg>
