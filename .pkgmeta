@@ -1,0 +1,16 @@
+# How CurseForge's packager builds the zip from a tagged commit. The addon's files are at the root of this repository, so the
+# packager only needs the folder's name, the hand-written changelog, and what to leave out. Dotfiles (.github, .gitignore, ...) it
+# skips itself. The license stays in: MIT asks for its notice in every copy.
+package-as: MinimapButtonSearch
+
+# The changelog on the CurseForge file page is written by hand, not built from commit messages.
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+ignore:
+  - dist
+  - scripts
+  - tests
+  - description.md
+  - README.md
