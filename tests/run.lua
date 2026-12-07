@@ -423,6 +423,7 @@ end)
 test('the CurseForge packager is told which folder to make, and the license goes with the zip', function ()
   eq(read('.pkgmeta'):find('package-as: MinimapButtonSearch', 1, true) ~= nil, true, 'package-as')
   eq(read('.pkgmeta'):find('manual-changelog', 1, true) ~= nil, true, 'manual-changelog')
+  eq(read('.pkgmeta'):find('\n  - docs\n', 1, true) ~= nil, true, 'the pictures for the pages are not part of the addon')
   eq(read('LICENSE'):find('MIT License', 1, true) ~= nil, true, 'MIT asks for its notice in every copy')
 end)
 

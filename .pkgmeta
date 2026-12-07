@@ -10,6 +10,7 @@ manual-changelog:
 
 ignore:
   - dist
+  - docs
   - scripts
   - tests
   - description.md
