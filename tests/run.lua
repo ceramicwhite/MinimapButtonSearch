@@ -411,6 +411,8 @@ test('every TOC has the same version and lists the code', function ()
     version = version or v
     eq(v, version, 'version in the ' .. suffix .. ' TOC')
     eq(toc:find('MinimapButtonSearch.lua', 1, true) ~= nil, true, 'the ' .. suffix .. ' TOC lists the code')
+    eq(toc:match('## Title: ([^\r\n]+)'), 'MinimapButtonButton Search Bar', 'the name of the project on CurseForge, in the ' .. suffix .. ' TOC')
+    eq(toc:match('## Dependencies: ([^\r\n]+)'), 'MinimapButtonButton', 'the game loads MinimapButtonButton first, per the ' .. suffix .. ' TOC')
   end
 end)
 
@@ -423,6 +425,7 @@ end)
 test('the CurseForge packager is told which folder to make, and the license goes with the zip', function ()
   eq(read('.pkgmeta'):find('package-as: MinimapButtonSearch', 1, true) ~= nil, true, 'package-as')
   eq(read('.pkgmeta'):find('manual-changelog', 1, true) ~= nil, true, 'manual-changelog')
+  eq(read('.pkgmeta'):find('\nrequired-dependencies:\n  - minimapbuttonbutton\n', 1, true) ~= nil, true, 'CurseForge lists MinimapButtonButton as a required dependency (its slug)')
   eq(read('.pkgmeta'):find('\n  - docs\n', 1, true) ~= nil, true, 'the pictures for the pages are not part of the addon')
   eq(read('LICENSE'):find('MIT License', 1, true) ~= nil, true, 'MIT asks for its notice in every copy')
 end)

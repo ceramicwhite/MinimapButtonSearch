@@ -8,6 +8,11 @@ manual-changelog:
   filename: CHANGELOG.md
   markup-type: markdown
 
+# MinimapButtonButton, which this addon cannot run without. These are CurseForge project slugs; no files are added to the zip. (The
+# game's own dependency is the "## Dependencies" line in the TOCs.)
+required-dependencies:
+  - minimapbuttonbutton
+
 ignore:
   - dist
   - docs

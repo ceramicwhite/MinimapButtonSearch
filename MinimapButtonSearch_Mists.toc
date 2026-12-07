@@ -1,6 +1,6 @@
 ## Interface: 50504
 
-## Title: MinimapButtonSearch
+## Title: MinimapButtonButton Search Bar
 ## Notes: Adds a search box to the MinimapButtonButton panel. Buttons that do not match what you type are greyed out.
 ## Author: jazzy
 ## Version: 1.0.0

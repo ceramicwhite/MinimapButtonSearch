@@ -84,5 +84,5 @@ jobs:
               # what is new in this version, from the changelog the zip carries
               awk -v v="$VERSION" '$1 == "##" { on = ($2 == v); next } on' CHANGELOG.md
             } > release-notes.md
-            gh release create "$GITHUB_REF_NAME" "$ZIP" --repo "$GITHUB_REPOSITORY" --verify-tag --title "MinimapButtonSearch $VERSION" --notes-file release-notes.md "${flags[@]}"
+            gh release create "$GITHUB_REF_NAME" "$ZIP" --repo "$GITHUB_REPOSITORY" --verify-tag --title "MinimapButtonButton Search Bar $VERSION" --notes-file release-notes.md "${flags[@]}"
           fi

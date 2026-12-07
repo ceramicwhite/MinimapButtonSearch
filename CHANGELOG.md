@@ -1,4 +1,4 @@
-# MinimapButtonSearch
+# MinimapButtonButton Search Bar
 
 ## 1.0.0
 

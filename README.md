@@ -1,4 +1,4 @@
-# MinimapButtonSearch
+# MinimapButtonButton Search Bar
 
 ![The search box above the MinimapButtonButton panel.](https://raw.githubusercontent.com/ceramicwhite/MinimapButtonSearch/main/docs/screenshots/search-box.png) ![Typing "atlas": one button stays bright, the rest are faded and grey.](https://raw.githubusercontent.com/ceramicwhite/MinimapButtonSearch/main/docs/screenshots/filtering.png)
 
@@ -12,7 +12,7 @@ Adds a search box above the [MinimapButtonButton](https://www.curseforge.com/wow
 
 ## Install
 
-Needs MinimapButtonButton. Put the `MinimapButtonSearch` folder in `Interface/AddOns`. `scripts/package.sh` builds the zip.
+Requires MinimapButtonButton (the game will not load this addon without it). Put the `MinimapButtonSearch` folder in `Interface/AddOns`. `scripts/package.sh` builds the zip.
 
 ## Limits
 

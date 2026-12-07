@@ -227,7 +227,7 @@ end
 local main = _G.MinimapButtonButtonButton;
 
 if (main == nil or main:GetChildren() == nil) then
-  print('|cff00ffffMinimapButtonSearch|r could not find the panel of MinimapButtonButton, so it does nothing.');
+  print('|cff00ffffMinimapButtonButton Search Bar|r could not find the panel of MinimapButtonButton, so it does nothing.');
 else
   createBox((main:GetChildren()), main);
 end

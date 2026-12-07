@@ -1,8 +1,8 @@
-# MinimapButtonSearch
+# MinimapButtonButton Search Bar
 
 **Find a minimap button without hovering over each one.** Adds a search box above the [MinimapButtonButton](https://www.curseforge.com/wow/addons/minimapbuttonbutton) panel. Click it and type: the buttons that do not match fade and turn grey, and the ones that do stay bright.
 
-Needs the **MinimapButtonButton** addon.
+**Requires the MinimapButtonButton addon**, which has to be installed and enabled.
 
 ![The search box above the MinimapButtonButton panel, with every minimap button lit.](https://raw.githubusercontent.com/ceramicwhite/MinimapButtonSearch/main/docs/screenshots/search-box.png)
 
